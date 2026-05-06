@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANU Kitchen Designs | Delicious Nigerian Meals</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">ANU <span>Kitchen</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="cart-icon" id="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <!-- Backgrounds changed via CSS animation -->
+            <div class="slide active"></div>
+        </div>
+        <div class="hero-content">
+            <h1 id="hero-title">Delicious Nigerian Meals, Delivered to You</h1>
+            <p>Welcome to ANU Kitchen Food and more. Taste the authentic homemade flavor.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn primary-btn">Order Now</a>
+                <a href="#menu" class="btn secondary-btn">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <div class="filter-btns">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rice">Rice Dishes</button>
+                <button class="filter-btn" data-filter="swallow">Swallow & Soup</button>
+                <button class="filter-btn" data-filter="chops">Small Chops</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Rice Dishes -->
+                <div class="menu-item" data-category="rice">
+                    <img src="jollof-rice-1.jpg"al="Jollof Rice">
+                    <div class="menu-info">
+                        <h3>Jollof Rice With Chicken</h3>
+                        <p class="price">₦2,500</p>
+                        <button class="add-to-cart" data-id="1" data-name="Jollof Rice With Chicken" data-price="2500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="rice">
+                    <img src="Nigerian_jelof_rice_01.jpg" alt="Fried Rice">
+                    <div class="menu-info">
+                        <h3>Fried Rice With Chicken</h3>
+                        <p class="price">₦2,500</p>
+                        <button class="add-to-cart" data-id="2" data-name="Fried Rice With Chicken" data-price="2500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="rice">
+                    <img src="" alt="Combo Rice">
+                    <div class="menu-info">
+                        <h3>Jollof/Fried Rice Combo</h3>
+                        <p class="price">₦3,000</p>
+                        <button class="add-to-cart" data-id="3" data-name="Jollof/Fried Rice Combo" data-price="3000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Swallow -->
+                <div class="menu-item" data-category="swallow">
+                    <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&q=80&w=500" alt="Egusi">
+                    <div class="menu-info">
+                        <h3>Eba + Egusi Soup</h3>
+                        <p class="price">₦3,000</p>
+                        <button class="add-to-cart" data-id="4" data-name="Eba + Egusi Soup" data-price="3000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="swallow">
+                    <img src="eba.webp" alt="Amala">
+                    <div class="menu-info">
+                        <h3>Amala + Ewedu</h3>
+                        <p class="price">₦3,000</p>
+                        <button class="add-to-cart" data-id="5" data-name="Amala + Ewedu" data-price="3000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="swallow">
+                    <img src="images (1).jpg" alt="Pounded Yam" width="2echo "# my-second-project" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/oluwasegunayomide171-lgtm/my-second-project.git
+git push -u origin main0px">
+                    <div class="menu-info">
+                        <h3>Pounded Yam + Ogbono</h3>
+                        <p class="price">₦3,500</p>
+                        <button class="add-to-cart" data-id="6" data-name="Pounded Yam + Ogbono" data-price="3500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Small Chops -->
+                <div class="menu-item" data-category="chops">
+                    <img src="https://images.unsplash.com/photo-1619860860774-1e2e17343432?auto=format&fit=crop&q=80&w=500" alt="Puff Puff">
+                    <div class="menu-info">
+                        <h3>Puff-puff (10 pcs)</h3>
+                        <p class="price">₦1,000</p>
+                        <button class="add-to-cart" data-id="7" data-name="Puff-puff (10 pcs)" data-price="1000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="chops">
+                    <img src="https://images.unsplash.com/photo-1601050638917-3f80fc01d1bd?auto=format&fit=crop&q=80&w=500" alt="Samosa">
+                    <div class="menu-info">
+                        <h3>Samosa (10 pcs)</h3>
+                        <p class="price">₦1,500</p>
+                        <button class="add-to-cart" data-id="8" data-name="Samosa (10 pcs)" data-price="1500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="chops">
+                    <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&q=80&w=500" alt="Spring Rolls">
+                    <div class="menu-info">
+                        <h3>Spring Rolls (10 pcs)</h3>
+                        <p class="price">₦1,500</p>
+                        <button class="add-to-cart" data-id="9" data-name="Spring Rolls (10 pcs)" data-price="1500">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-motorcycle"></i>
+                    <h3>Food Delivery</h3>
+                    <p>Fast and reliable delivery to your doorstep within minutes.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Event Catering</h3>
+                    <p>Make your weddings and parties memorable with our delicious meals.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-boxes"></i>
+                    <h3>Bulk Orders</h3>
+                    <p>Office lunch or family gathering? We handle large volume orders with care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container about-flex">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=600" alt="Cooking">
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">About ANU Kitchen Designs</h2>
+                <p>At ANU Kitchen Designs, we believe food is an art. Our journey started with a simple passion for authentic Nigerian flavors and the joy of sharing homemade meals.</p>
+                <p>We source our ingredients fresh daily, maintain the highest hygiene standards, and cook every meal with a "mother's touch" to ensure you get that premium home taste every time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonial-slider" id="testimonial-slider">
+                <div class="testimonial-card">
+                    <p>"The best Jollof Rice I have ever ordered! The chicken was so tender."</p>
+                    <h4>- Sarah J.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Their Small Chops are always fresh and delivered on time for our office meetings."</p>
+                    <h4>- Emeka O.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-form-container">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="contact-name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="contact-email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contact-message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <i class="fas fa-times" id="close-cart"></i>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items added via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="total">Total: <span id="cart-total">₦0</span></div>
+            <button class="checkout-btn" id="checkout-btn">Checkout Now</button>
+            <button class="whatsapp-btn" id="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> Order via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal-content">
+            <i class="fas fa-times close-modal" id="close-modal"></i>
+            <h3>Delivery Details</h3>
+            <form id="delivery-form">
+                <input type="text" id="customer-name" placeholder="Full Name" required>
+                <input type="tel" id="customer-phone" placeholder="Phone Number" required>
+                <textarea id="customer-address" placeholder="Delivery Address" required></textarea>
+                <button type="submit" class="btn primary-btn">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>ANU Kitchen</h3>
+                    <p>Authentic Nigerian Meals at your doorstep.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-socials">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ANU Kitchen Designs. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
